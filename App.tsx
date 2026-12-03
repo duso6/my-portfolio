@@ -35,6 +35,7 @@ const App: React.FC = () => {
                   imageSrc={app.image}       // "image" from data becomes "imageSrc"
                   tags={app.techStack}       // "techStack" from data becomes "tags"
                   features={app.features}
+                  projectUrl={app.projectUrl}
                />
             </div>
           ))}

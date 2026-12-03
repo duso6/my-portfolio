@@ -8,6 +8,7 @@ interface MobileAppCardProps {
   imageSrc: string; // This is the new variable for the image!
   tags: string[];
   features: string[];
+  projectUrl?: string;
 }
 
 const MobileAppCard: React.FC<MobileAppCardProps> = ({
@@ -16,6 +17,7 @@ const MobileAppCard: React.FC<MobileAppCardProps> = ({
   imageSrc, // 2. Receive the image variable here
   tags,
   features = [],
+  projectUrl,
 }) => {
   return (
     <div className="flex flex-col lg:flex-row items-center gap-10 p-10 bg-[#111827] rounded-3xl border border-[#1f2937]">
@@ -81,6 +83,16 @@ const MobileAppCard: React.FC<MobileAppCardProps> = ({
             </span>
           ))}
         </div>
+        {projectUrl && projectUrl !== '#' && (
+          <a
+            href={projectUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex mt-6 px-5 py-3 rounded-xl bg-emerald-500 text-slate-950 font-bold hover:bg-emerald-400 transition-colors"
+          >
+            View app
+          </a>
+        )}
       </div>
     </div>
   );

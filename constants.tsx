@@ -54,6 +54,21 @@ export const AUTOMATION_PROJECTS: AutomationProject[] = [
 export const MOBILE_APPS = [
   {
     id: 1,
+    name: "Microbizz",
+    tagline: "Mobile Banking Platform.",
+    description: "A mobile banking platform that allows users to manage their finances, make payments, and access financial services on the go. It provides a seamless and secure banking experience.",
+    features: [
+      "Authentication and Account Security.",
+      "Money Transfer.",
+      "Payment and Bill management.",
+      "Savings and Finanical management.",
+    ],
+    techStack: ["Flutter", "Dart", "Dio", "Riverpod"],
+    image: "/my-portfolio/Microbizz.jpg",
+    projectUrl: "https://apps.apple.com/ng/app/microbiz-app/id6749076655"
+  },
+  {
+    id: 2,
     name: "2Easy (Fitness Ecosystem)",
     tagline: "Fitness Made Simple.",
     description: "A streamlined application designed to remove friction from workout tracking, membership management, and scheduling. It bridges the gap between complex gym data and user-friendly progress tracking.",
@@ -68,7 +83,7 @@ export const MOBILE_APPS = [
     projectUrl: "#"
   },
   {
-    id: 2,
+    id: 3,
     name: "Be-commerce (Native Retail)",
     tagline: "Shop Smarter, Faster, Securely.",
     description: "A robust mobile shopping solution bridging the gap between complex online stores and native mobile performance. Handles the entire lifecycle from discovery to secure payment and logistics.",
@@ -83,7 +98,7 @@ export const MOBILE_APPS = [
     projectUrl: "#"
   },
   {
-    id: 3,
+    id: 4,
     name: "SchoolBase (Attendance Management)",
     tagline: "Secure Schools. Smart Attendance.",
     description: "An NFC-based attendance system simplifying student tracking for admins and security staff. Designed for offline reliability and rapid role-based access control.",
@@ -96,5 +111,5 @@ export const MOBILE_APPS = [
     techStack: ["Flutter", "Dart", "Provider", "NFC Manager", "SQLite"],
     image: "/my-portfolio/nfc.jpeg.jpeg", // Update this filename to match your actual image
     projectUrl: "#"
-  }
+  },
 ];
